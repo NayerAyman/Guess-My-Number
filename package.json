@@ -1,0 +1,11 @@
+{
+  "name": "guessmyname",
+  "version": "1.0.0",
+  "description": "game",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "nayer ayman",
+  "license": "ISC"
+}
